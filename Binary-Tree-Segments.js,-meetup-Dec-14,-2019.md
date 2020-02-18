@@ -1,8 +1,11 @@
-*  ###  This repository contains code to show to people.
- 
-*  ### For those of you who were at the algorithms tutorial on segment trees, there is code in here for you to take a look at.
- 
-*  ### The spirit of the code is to show and demonstrate the core concepts of what we are doing that day.
+
+*  ### For those of you who were at the algorithms tutorial on segment trees, Here is my attempt at binary segment trees. The file is
+&nbsp;  &nbsp;  &nbsp;  &nbsp;    _****_binaryTreeTreeSegments.js_****_ 
+
+
+*  ### The meetup was Algorithms Tutorial: Segment Trees Part 2 - More Advanced Concepts, Tech Interviews and competitive programming, and was held at Hackerdojo in Santa Clara on Dec 14, 2019. 
+
+
 
 *  ###  The highlight of the code is the console.log statements (print statements). The console.log statements provide a  real time log as you recursively call the traverse function. It is fascinating to see the code working like this. You can see it as it goes up and down the stack. 
  
