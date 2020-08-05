@@ -5,22 +5,26 @@
 Given an array of ‘K’ sorted LinkedLists,
 merge them into one sorted list.
 
-## Solution:
+## Solution #1:
 
 See file
 
  **_merge_list.py_**
 
+## Solution #2:
 
+See file
+
+ **_merge_list_better.py_**
 
    
 ## Discussion:
 
-This is not the best solution. A much better solution
+Solution #1 is not the best solution. A much better solution
 can be found at:  Grokking the Coding Interview, Pattern: K-way merge,
 Merge K Sorted Lists (medium).
 
-As I added values to the heap, I had a dictionary
+In solution #1, as  I added values to the heap, I had a dictionary
 that kept track of what list those values came from. 
 This was so I could advance the pointer on that particular list.
 This worked, but I had two data structures,
@@ -35,6 +39,10 @@ and push that  ListNode's  next ListNode onto the heap.
 In the class definition of ListNode they used Python's
 magic methods to define an overload for __lt__. This is
 a key factor their code.  
+
+In solution #2, I did it the way Grokking did it, and 
+that is a much simpler and better solution. Notice the
+overload of __lt__ in the ListNode object, that is the key.
 
 Grokking sure has a way of exposing your weaknesses, and 
 this is a grand way to learn and find out what they are.
